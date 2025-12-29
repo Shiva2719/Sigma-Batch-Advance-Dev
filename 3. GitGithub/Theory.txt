@@ -1,0 +1,13 @@
+Basic Commands
+
+clone -> Cloning a repository on our local machine 
+status -> display the status of the code
+add -> adds new or changed files in ur working directory to the git staging are (git add fileName)
+commit -> it is the record of change 
+push -> upload local repo content to remote repo
+init -> used to create a new git repo
+git remote add origin < link >
+git remove -v -> (to verify remote)
+git branch -> to check branch 
+git branch -M main -> (to rename branch)
+git push origin main 

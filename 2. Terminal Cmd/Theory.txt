@@ -1,0 +1,42 @@
+ls -> list files (show my files)
+pwd -> print working directory (where am i ?)
+clear -> clear screen 
+
+Navigations 
+Inside & Outside directories 
+
+cd -> change directory 
+cd .. -> back button
+cd ../.. -> 2 times back
+cd Desktop/GSAP -> Inside desktop there is a folder GSAP
+code . -> we can open that folder using terminal
+
+Paths 
+Absolute & Relative 
+
+cd Desktop/GSAP (relative path)
+cd /Users/"SHIVA NIRWAN"/OneDrive (absolute path)
+
+cd / -> root directory
+cd ~ -> home directory
+
+Making Directories 
+
+mkdir -> make directory 
+
+Touch Command 
+
+used to create files
+
+New-Item index.html
+New-Item app.js
+
+touch index.html
+touch app.js
+touch abc.txt
+
+Deleting Files & Folders
+
+rm -> remove files
+rmdir -> remove empty folders
+rm -rf -> remove any folders 
